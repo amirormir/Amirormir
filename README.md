@@ -67,7 +67,4 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amirormir&theme=tokyonight&hide_border=true" alt="streak"/>
 </p>
 
-<!-- ═══════════════ TROPHÉES ═══════════════ -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Amirormir&theme=tokyonight&no-frame=true&column=7" alt="trophées"/>
-</p>
+
