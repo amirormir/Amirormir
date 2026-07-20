@@ -1,4 +1,4 @@
-<h1 align="center">r 👋</h1>
+<h1 align="center">Amir 👋</h1>
 <p align="center">
   <em>Développeur full-stack</em>
 </p>
