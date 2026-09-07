@@ -54,6 +54,4 @@ Développeur full-stack & IoT chez **Equans Ineo** (Montpellier, stage puis alte
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama_·_RAG-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
-## 📊 GitHub
 
-![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Amirormir&layout=compact&theme=default&hide_border=true)
